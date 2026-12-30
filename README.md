@@ -23,3 +23,5 @@ A desktop macro application for Windows, designed for Minecraft 1.8.9 PvP enviro
 - Automatic cleanup on application shutdown
 - PyInstaller-compatible standalone build
 - !!! RUN AS ADMINISTRATOR !!!
+
+<img width="1144" height="977" alt="image" src="https://github.com/user-attachments/assets/6b63fc89-7a2b-41e9-a9e1-58e111120fa6" />
